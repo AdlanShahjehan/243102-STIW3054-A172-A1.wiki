@@ -1,1 +1,1 @@
-![Class Digram](https://imgur.com/a/wx7mI)
+![Class Digram](https://imgur.com/OJlRhc6)
