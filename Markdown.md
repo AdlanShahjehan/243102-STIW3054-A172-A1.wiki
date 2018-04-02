@@ -1,12 +1,12 @@
-# Asignment 1 STIW3054 A172 - 243102
+# Asignment 2 STIW3054 A172 - 243102
 
 ## STIX 3912 Practicum
 
 ### `U5a (BSc IT)`
 
-No. | Matric No. | Name | Supervisor | 
+# | Matric # | Name | Supervisor | 
 :--:|:--:|--|-- 
-1 | 243102 | MOHD ADLAN SHAH BIN SHAHJEHAN | Zhamri Bin Ani | 
+1 | 218780 | SAFFREE MA | Dr Amran Ahmad | 
 2 | 223607 | WAN MEERA CHE AMRI | Ahmad Tajudin Baharin | 
 3 | 223859 | ABDI FATAH ABUKAR AHMED | Rosmadi Bakar | 
 4 | 224989 | ADITYO HAMADI | Rosmadi Bakar | 
